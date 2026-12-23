@@ -2,7 +2,7 @@
   "bio": "Desenvolvedor de Sistemas & Backend | C# (.NET) & Lua",
   "active-projects": "Projetos Ativos",
   "active-project1-description": "Fork para traduzir o KiraStudio para português.",
-  "active-project2-description": "Um bot do Discord que usa a API NetCord.",
+  "active-project2-description": "Um bot para Discord construído em .NET 10 utilizando NetCord e Gemini para interações de chat com IA e funcionalidades gerais.",
   "other-projects": "Outros Projetos",
   "other-project1-description": "Port do Tile Puzzle Ultimate para o Nintendo 3DS.",
   "other-project2-description": "Uma micro-engine 2D leve escrita em Lua, desenhada para o Nintendo 3DS.",

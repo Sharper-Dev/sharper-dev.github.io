@@ -2,7 +2,7 @@
   "bio": "Backend & Systems Developer | C# (.NET) & Lua",
   "active-projects": "Active Projects",
   "active-project1-description": "A fork to localize the KiraStudio software to portuguese.",
-  "active-project2-description": "A discord bot that uses NetCord API.",
+  "active-project2-description": "A Discord bot built in .NET 10, leveraging NetCord and Google Gemini for AI chat interactions and general features.",
   "other-projects": "Other Projects",
   "other-project1-description": "Tile Puzzle Ultimate port for Nintendo 3DS.",
   "other-project2-description": "A lightweight 2D micro-engine written in Lua, designed for the Nintendo 3DS.",
